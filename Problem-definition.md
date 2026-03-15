@@ -151,3 +151,126 @@
     </tr>
   </tbody>
 </table>
+ <h3>3.2 Identifying client's objectives</h3>
+ <table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <th>Client Objectives</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Develop a compact, automatic fire-fighting robot.</td>
+    </tr>
+    <tr>
+      <td>Ensure the robot is portable and user-friendly.</td>
+    </tr>
+    <tr>
+      <td>Capable of operating effectively in confined indoor spaces.</td>
+    </tr>
+    <tr>
+      <td>Prioritize user safety by minimizing human exposure to hazardous environments.</td>
+    </tr>
+  </tbody>
+</table>
+<h4>Problem definition 1.1</h4>
+<table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <th>Definition</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Design a lightweight, portable, user‑friendly fire‑fighting robot that can be easily transported, quickly deployed, and operated with minimal training, ensuring efficient performance during emergency situations.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h5>3.4 Identifying Constraints</h5>
+<table border="1" cellspacing="0" cellpadding="8" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <th>Constraints</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Budget must not exceed 5000 rupees.</td>
+    </tr>
+    <tr>
+      <td>Water storage capacity limited to 1–2 liters.</td>
+    </tr>
+    <tr>
+      <td>Battery life should allow 2–3 hours of operation per charge.</td>
+    </tr>
+    <tr>
+      <td>Must maintain a safe distance from high‑temperature zones.</td>
+    </tr>
+    <tr>
+      <td>Must avoid collisions during navigation.</td>
+    </tr>
+  </tbody>
+</table>
+     
+<table border="1" cellspacing="0" cellpadding="10" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <h7>problem Definition 1.2</h7>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Design an economical fire‑fighting robot that must be developed under a budget of Rs. 5000, 
+        that should include a reservoir with a capacity of only 1–2 liters, 
+        and that can operate continuously for 2–3 hours on a single charge.
+      </td>
+    </tr>
+  </tbody>
+</table>
+<h8>Identifying Objectives</h8>
+<table border="1" cellspacing="0" cellpadding="10" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <th>Functions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Detect fire sources using flame, temperature, and smoke sensors.</td>
+    </tr>
+    <tr>
+      <td>Navigate obstacles autonomously while approaching fire locations.</td>
+    </tr>
+    <tr>
+      <td>Approach the fire location with precision.</td>
+    </tr>
+    <tr>
+      <td>Activate fire suppression system (water/CO₂/dry chemical) accurately.</td>
+    </tr>
+    <tr>
+      <td>Provide real‑time alerts and status updates to the user during operation.</td>
+    </tr>
+  </tbody>
+</table>
+<h9>problem Definition 1.3</h9>
+<table border="1" cellspacing="0" cellpadding="10" style="border-collapse: collapse; width: 100%; font-family: Arial, sans-serif;">
+  <thead style="background-color: #f4f6f8;">
+    <tr>
+      <th>Objective Definition</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        Design an automatic, compact, and efficient fire‑fighting robot capable of detecting, approaching, 
+        and extinguishing indoor and outdoor fires in hazardous environments. It should be lightweight, 
+        portable, and user‑friendly so that it can be easily transported, quickly deployed, and operated 
+        with minimal training. It should also move effectively in restricted indoor areas, ensuring reliable 
+        performance even in challenging environments.
+      </td>
+    </tr>
+  </tbody>
+</table>
