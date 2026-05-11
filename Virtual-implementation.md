@@ -48,7 +48,10 @@
   <h2>Aditya</h2>
  <img width="896" height="972" alt="final_op" src="https://github.com/user-attachments/assets/1dc4a9d6-0dbe-43a2-b555-5faab4fad6cb" /></h2>
  
- 
+ <section id="circuit-diagram">
+  <h2>**Finalized Model :**</h2>
+<img width="896" height="972" alt="final_op" src="https://github.com/user-attachments/assets/1dc4a9d6-0dbe-43a2-b555-5faab4fad6cb" />
+
   
 
 <section id="circuit-diagram">
