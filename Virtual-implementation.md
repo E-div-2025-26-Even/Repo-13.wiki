@@ -33,7 +33,7 @@
   <h2>Virtual Implementation 2-D designs</h2>
 
 <section id="circuit-diagram">
-  <h2>Aditya</h2>
+  <h2>Sumanth</h2>
 <img width="1600" height="1200" alt="adi model vi" src="https://github.com/user-attachments/assets/9f4b6364-221e-4a9a-85d1-ffe460132789" />
 
 <section id="circuit-diagram">
@@ -41,17 +41,11 @@
 <img width="988" height="1306" alt="irfan_vi" src="https://github.com/user-attachments/assets/6c8a0730-7c4b-496e-9c3c-ba01c0dd341c" />
 
 <section id="circuit-diagram">
-  <h2>Sumanth</h2>
+  <h2>Karan</h2>
 <img width="704" height="948" alt="vi_karan" src="https://github.com/user-attachments/assets/bc5ec31a-ccb4-4b92-8fb0-a0c5c9b081b4" />
 
 <section id="circuit-diagram">
-  <h2>Karan</h2>
-<img width="1472" height="1376" alt="vi_suman" src="https://github.com/user-attachments/assets/378a11fa-be04-4742-9c06-9937184fa7b4" />
-
-
-<section id="circuit-diagram">
-  <h2>**For our 2D design under Virtual implementation we have concluded by combining all our ideas into single master piece------->**
-
+  <h2>Aditya</h2>
  <img width="896" height="972" alt="final_op" src="https://github.com/user-attachments/assets/1dc4a9d6-0dbe-43a2-b555-5faab4fad6cb" /></h2>
  
  
