@@ -1,64 +1,39 @@
-
-
 <h2>Battery / Adapter Selection Calculation</h2>
 
-<p><strong>Current Requirement</strong></p>
+<p><b>Components Used</b></p>
 
-<div class="math">
-5 Motors = 5 × 0.3 = 1.5 A
-</div>
+<p>5 × 60 RPM DC Motors = 5 × 0.30 A = 1.50 A</p>
 
-<div class="math">
-ESP32 = 0.25 A
-</div>
+<p>ESP32 = 0.25 A</p>
 
-<div class="math">
-L298N Driver = 0.05 A
-</div>
+<p>L298N Motor Driver = 0.05 A</p>
 
-<div class="math">
-9V Water Pump = 0.50 A
-</div>
+<p>9V Water Pump = 0.50 A</p>
 
-<p>Total Current:</p>
+<p><b>Total Current Required</b></p>
 
-<div class="math">
-I = 1.5 + 0.25 + 0.05 + 0.50
-</div>
+<p>I = 1.50 + 0.25 + 0.05 + 0.50</p>
 
-<div class="math">
-I = 2.30 A
-</div>
+<p>I = 2.30 A</p>
 
-<p>Adding 25% Safety Margin:</p>
+<p><b>Including 25% Safety Margin</b></p>
 
-<div class="math">
-Irequired = 2.30 × 1.25
-</div>
+<p>I<sub>required</sub> = 2.30 × 1.25</p>
 
-<div class="math">
-Irequired = 2.88 A
-</div>
+<p>I<sub>required</sub> = 2.88 A</p>
 
-<p>Power Requirement:</p>
+<p>I<sub>required</sub> ≈ 3 A</p>
 
-<div class="math">
-P = V × I
-</div>
+<p><b>Power Requirement</b></p>
 
-<div class="math">
-P = 12 × 2.88
-</div>
+<p>P = V × I</p>
 
-<div class="result">
-P = 34.56 W
-</div>
+<p>P = 12 × 2.88</p>
 
-<h3>Selected Battery</h3>
+<p>P = 34.56 W</p>
 
-<div class="result">
-12V, 3A Battery Pack
-</div>
+<p><b>Result</b></p>
 
-</body>
-</html>
+<p>Required Battery Capacity = 12V, 3A</p>
+
+<p>The selected 12V battery pack is sufficient to power the ESP32, L298N motor driver, five DC motors and the water pump.</p>
