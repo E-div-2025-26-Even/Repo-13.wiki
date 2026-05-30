@@ -1,60 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Motor Selection Calculation</title>
-<style>
-body{font-family:Arial;margin:40px;line-height:1.8;}
-.math{background:#f4f4f4;padding:8px;margin:10px 0;border-left:4px solid #007bff;}
-.result{background:#d4edda;padding:10px;font-weight:bold;border-left:5px solid #28a745;}
-</style>
-</head>
-<body>
-
 <h2>Motor Selection Calculation</h2>
 
-<p><strong>Selected Motor:</strong></p>
+<p><b>Selected Motor:</b> 12V DC Geared Motor</p>
 
-<div class="math">
-60 RPM DC Geared Motor
-</div>
+<p><b>Rated Speed:</b> 60 RPM</p>
 
-<div class="math">
-Rated Torque = 3.6 kg·cm
-</div>
+<p><b>Rated Torque:</b> 3.6 kg·cm</p>
 
-<p>Conversion:</p>
+<p>From Torque Calculation:</p>
 
-<div class="math">
-1 kg·cm = 0.0981 N·m
-</div>
+<p>Required Torque = 3.6 kg·cm</p>
 
-<div class="math">
-Tm = 3.6 × 0.0981
-</div>
+<p>Motor Rated Torque = 3.6 kg·cm</p>
 
-<div class="math">
-Tm = 0.353 N·m
-</div>
+<p>Condition:</p>
 
-<p>Total Torque from 5 Motors:</p>
+<p>Motor Torque ≥ Required Torque</p>
 
-<div class="math">
-Ttotal = 5 × 0.353
-</div>
+<p>3.6 ≥ 3.6</p>
 
-<div class="result">
-Ttotal = 1.765 N·m
-</div>
+<p><b>Result:</b></p>
 
-<p>Comparison:</p>
-
-<div class="math">
-1.765 > 0.797
-</div>
-
-<div class="result">
-Selected Motors Satisfy Torque Requirement
-</div>
-
-</body>
-</html>
+<p>The selected 60 RPM DC geared motor satisfies the torque requirement of the firefighting robot and is therefore suitable for the application.</p>
