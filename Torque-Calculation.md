@@ -1,46 +1,22 @@
-
-
 <h2>Torque Calculation</h2>
 
-<p><strong>Formula:</strong></p>
+<p>Given:</p>
 
-<div class="math">
-T = (m × g × D) / 2
-</div>
+<p>Robot Mass = 1.11 kg</p>
+<p>Wheel Diameter = 0.065 m</p>
 
-<p>Where:</p>
+<p>Formula:</p>
 
-<div class="math">
-m = 2.5 kg
-</div>
+<p>T = (m × g × D)/2</p>
 
-<div class="math">
-g = 9.81 m/s²
-</div>
+<p>T = (1.11 × 9.81 × 0.065)/2</p>
 
-<div class="math">
-D = 0.065 m
-</div>
+<p>T = 0.353 N·m</p>
 
-<p>Substituting values:</p>
+<p>Converting to kg·cm:</p>
 
-<div class="math">
-T = (2.5 × 9.81 × 0.065)/2
-</div>
+<p>T = 0.353 / 0.0981</p>
 
-<div class="math">
-T = 1.594 / 2
-</div>
+<p><b>T = 3.6 kg·cm</b></p>
 
-<div class="result">
-T = 0.797 N·m
-</div>
-
-<h3>Final Result</h3>
-
-<div class="result">
-Required Wheel Torque = 0.797 N·m
-</div>
-
-</body>
-</html>
+By referring to the specification and comparing torque and rpm we finally get : 60 rpm
